@@ -1,0 +1,102 @@
+.tasks {
+    padding: 0px 0px 70px 0px;
+}
+
+.tasks>.container>h2 {
+    margin-bottom: 30px;
+
+    color: #111827;
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.task {
+    padding: 20px;
+
+    background-color: #fff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+}
+
+.task-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.task-info h3 {
+    color: #111827;
+    font-size: 1.05rem;
+}
+
+/* .badge {
+    display: inline-block;
+
+    margin-bottom: 18px;
+    padding: 6px 12px;
+
+    color: #1d4ed8;
+    background-color: #dbeafe;
+
+    border-radius: 999px;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+} */
+
+.tarefa-a-fazer,
+.tarefa-em-andamento,
+.tarefa-pronta {
+    display: inline-block;
+
+    margin-bottom: 18px;
+    padding: 6px 12px;
+
+    border-radius: 999px;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.tarefa-pronta {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+.tarefa-em-andamento {
+    color: #646516;
+    background-color: #f9fcdc;
+}
+
+.tarefa-a-fazer {
+    color: #64748b;
+    background-color: #e5e7eb;
+}
+
+.progress-bar {
+    height: 3vh;
+    width: 100%;
+
+    background-color: #e5e7eb;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+
+    background-color: #2563eb;
+
+    border-radius: 5px;
+}
