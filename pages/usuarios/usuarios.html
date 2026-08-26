@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,10 @@
     <link rel="stylesheet" href="usuarios.css">
     <link rel="stylesheet" href="../../style.css">
 </head>
+
 <body>
-        <header class="header">
+
+    <header class="header">
         <div class="container header-content">
             <h1 class="logo">DevTasks</h1>
 
@@ -21,5 +24,53 @@
             </nav>
         </div>
     </header>
+
+    <main>
+
+        <h2 class="titulo-usuarios">Usuários</h2>
+
+        <div class="div-info">
+            <form class="form-info">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="text" id="email" placeholder="Digite seu E-mail">
+
+                <a href="#" class="button primary">Adicionar Usuário</a>
+            </form>
+        </div>
+
+        <div class="cadastrados">
+            <h3 id="titulo-usu-cad">Usuários Cadastrados</h3>
+
+            <table>
+                <tr>
+                    <td>Ana</td>
+                    <td>ana@email.com</td>
+                </tr>
+                <tr>
+                    <td>Carlos</td>
+                    <td>carlos@email.com</td>
+                </tr>
+                <tr>
+                    <td>Marina</td>
+                    <td>marina@email.com</td>
+                </tr>
+            </table>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; 2026 DevTasks. Projeto desenvolvido para fins educacionais.
+            </p>
+        </div>
+    </footer>
+
 </body>
+
 </html>
