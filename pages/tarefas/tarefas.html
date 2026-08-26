@@ -3,23 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevTasks - Tarefas</title>
-
-    <link rel="stylesheet" href="tarefas.css">
-    <link rel="stylesheet" href="../../style.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <header class="header">
-        <div class="container header-content">
-            <h1 class="logo">DevTasks</h1>
-
-            <nav class="nav">
-                <a href="../../index.html">Home</a>
-                <a href="tarefas.html" class="active">Tarefas</a>
-                <a href="../usuarios/usuarios.html">Usuários</a>
-                <a href="../progresso/progresso.html">Progresso</a>
-            </nav>
-        </div>
+    <header>
+        <h1>DevTasks</h1>
+        <nav>
+            <a id="home" href="#">Home</a>
+            <a id="Tarefas" href="#">Tarefas</a>
+            <a id="usuarios" href="#">Usuários</a>
+            <a id="Progresso" href="#">Progresso</a>
+             </nav>
     </header>
+    <main>
+        <section>
+            <span>Gerenciamento de tarefas</span>
+            <h2>Tarefas</h2>
+         <p>Organize e acompanhe suas atividades</p>
+        </section>
+        <section>
+            <h3>Nova Tarefa</h3>
+            <div>
+                <p>Adicione uma nova tarefa para manter tudo organizado.</p>
+                <input type="text" placeholder="Descreva uma nova tarefa...">
+                <button> Adicionar tarefa</button>
+                </div>
+        </section>
+
+        <section>
+            <h3>Minhas tarefas</h3>
+        </section>
+<div class="task-list">
+        <article>
+            <span>✓</span>
+            <h4>Estudar HTML</h4>
+            <p>Finalizar estrutura da página</p>
+            <small>Concluída</small>
+        </article>
+        <article>
+            <span>○</span>
+            <h4>Praticar CSS</h4>
+            <p>Criar o layout da página.</p>
+            <small>Pendente</small>
+        </article>
+
+        <article>
+            <span>○</span>
+            <h4>Fazer atividade</h4>
+            <p>Finalizar o projeto.</p>
+            <small>Pendente</small>
+        </article>
+</div>
+<div class="rodapé">
+    <p>©️</p>
+    <p>2026 DevTasks -</p>
+    <p>Projeto desenvolvido para fins educacionais </p>
+
+
+</div>
+
+    </main>
+
+   
+
+    
 </body>
 </html>
