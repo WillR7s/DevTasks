@@ -4,18 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../style.css">
     <link rel="stylesheet" href="tarefas.css">
 </head>
 <body>
-    <header>
-        <h1>DevTasks</h1>
-        <nav>
-            <a id="home" href="../../index.html">Home</a>
-            <a id="Tarefas" href="tarefas.html">Tarefas</a>
-            <a id="usuarios" href="../../pages/usuarios/usuarios.html">Usuários</a>
-            <a id="Progresso" href="../progresso/progresso.html">Progresso</a>
-             </nav>
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo">DevTasks</h1>
+
+            <nav class="nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="pages/tarefas/tarefas.html">Tarefas</a>
+                <a href="pages/usuarios/usuarios.html">Usuários</a>
+                <a href="pages/progresso/progresso.html">Progresso</a>
+            </nav>
+        </div>
     </header>
     <main>
         <section>
@@ -56,14 +59,13 @@
             <small>Pendente</small>
         </article>
 </div>
-<div class="rodapé">
-    <p>©️</p>
-    <p>2026 DevTasks -</p>
-    <p>Projeto desenvolvido para fins educacionais </p>
-
-
-</div>
-
+<footer class="footer">
+        <div class="container">
+            <p>
+                &copy; 2026 DevTasks. Projeto desenvolvido para fins educacionais.
+            </p>
+        </div>
+    </footer>
     </main>
 
    

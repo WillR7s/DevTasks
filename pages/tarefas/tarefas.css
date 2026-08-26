@@ -1,55 +1,18 @@
+
 body
 {
-    Margin:0;
-    font-family:arial,sans-serif;
-    background-color:#f7f9fc;
-
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    background-color: #f8fafc;
+    line-height: 1.6;
 }
 
-header{
-    background-color:fffff;
-   display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 0 auto;
-    padding: 5px 250px;
-    border-bottom: 1px solid #ddd;
-
-}
 
 h1{
     color:#1f52b5;
-}
-
-#Tarefas {
-    color: #2864d7;
-    padding:10px;
-     text-decoration: none;
-    font-size: 14px;
-}
-
-#home {
-    color: #667085;
-    padding:10px;
-     text-decoration: none;
-    font-size: 14px;
-}
-
-
-#usuarios {
-    color: #667085;
-    padding:10px;
-      text-decoration: none;
-    font-size: 14px;
     
 }
 
-#Progresso {
-    color: #667085;
-    padding:10px;
-      text-decoration: none;
-    font-size: 14px;
-}
 
 main {
     max-width: 1100px;
@@ -118,6 +81,7 @@ main > section:last-child > h3 {
     margin-top:20px;
     
 }
+
 .task-list
 {
     display:grid;
@@ -142,16 +106,17 @@ main > section:last-child > h3 {
         grid-template-columns: 1fr;
     }
 
-    main > section:nth-child(2) div { /*coloca o inpu e o botão um em baixo do outro*/
+    main > section:nth-child(2) div { /*coloca o input e o botão um em baixo do outro*/
         flex-direction: column;
     }
 }
-.rodapé { 
-    background-color: white;
-    padding:20px;
-    margin-top:10px;
-
-     text-align: center;
-   
-  
+.footer {
+    padding: 25px 0;
+    margin:50px;
+    color: #64748b;
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    font-size: 0.9rem;
 }
+
