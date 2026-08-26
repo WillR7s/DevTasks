@@ -1,0 +1,159 @@
+body
+{
+    Margin:0;
+    font-family:arial,sans-serif;
+    background-color:#f7f9fc;
+
+}
+
+header{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+   
+    margin: 0 auto;
+
+    padding: 5px 250px;
+    border-bottom: 1px solid #ddd;
+
+}
+
+h1{
+    color:#1f52b5;
+}
+
+#Tarefas {
+    color: #2864d7;
+    padding:10px;
+     text-decoration: none;
+    font-size: 14px;
+}
+
+#home {
+    color: #667085;
+    padding:10px;
+     text-decoration: none;
+    font-size: 14px;
+}
+
+
+#usuarios {
+    color: #667085;
+    padding:10px;
+      text-decoration: none;
+    font-size: 14px;
+    
+}
+
+#Progresso {
+    color: #667085;
+    padding:10px;
+      text-decoration: none;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+main span {
+    display: inline-block;
+     padding: 8px 12px;
+     background-color: #e7f0ff;
+     color: #2864d7;
+     border-radius:20px;
+}
+h2{
+    Margin-bottom:20px;
+}
+
+main h2{
+    font-size:42px;
+    margin:20px 0 10px;
+}
+
+main > section:first-child p { /*seletor especifico: pega o p da primeira section direto do main*/
+ color:#667085;
+ margin: 0;
+ font-size:16px;
+}
+
+main > section:nth-child(2) {
+    background: white;
+    padding:30px;
+    margin-top:40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* cria uma sombra suave que da a sensação de card*/
+}
+
+main > section:nth-child(2) input {
+    flex:1; /* diz ao input o espaço que ele tem que ocupar  */
+    padding:4px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size:15px;
+}
+
+main > section:nth-child(2) button {
+    padding:14px 22px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2864d7;
+    color:white;
+    cursor:pointer; /* faz o cursor virar uma maozinha ao passar sobre o botão*/
+
+}
+
+main > section:nth-child(2) button:hover { /* aplicar essa cor quando o mouse estiver sobre o botão*/
+    Background-color:#1f52b5;
+}
+
+main > section:last-child {
+    margin-top:45px;
+    display:block;
+
+}
+
+main > section:last-child > h3 {
+    margin-top:20px;
+    
+}
+.task-list
+{
+    display:grid;
+    grid-template-columns: repeat(3,1fr); /*Divide o espaço em 3 colunas - 1fr significa uma fração de espaço disponivel*/
+    gap:20px;
+}
+
+.task-list article {
+    background:white;
+    padding:24px;
+    border-radius:12px;
+    border: 1px solid #e6e8ec;
+    box-shadow:0 3px 10px rgba(0,0,0,0.6);
+}
+
+.task-list article:hover {
+    transform:translateY(-3px);  /*Move o card 3px para cima quando passar o mouse */
+}
+
+@media (max-width: 768px) {  /*Quando a tela tiver 768px, coloque os cards em uma coluna*/
+    .task-list {
+        grid-template-columns: 1fr;
+    }
+
+    main > section:nth-child(2) div { /*coloca o inpu e o botão um em baixo do outro*/
+        flex-direction: column;
+    }
+}
+.rodapé { 
+    background-color: white;
+    padding:20px;
+    margin-top:10px;
+
+     text-align: center;
+   
+  
+}
